@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta name="description" content="Photo gallery of Moloro Chicken Farm — see our free-range chickens, farm operations, and life on the farm in Limpopo, South Africa.">
+    <title>Gallery — Moloro Chicken Farm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header class="site-header site-header--solid" role="banner">
+        <nav class="nav-container" role="navigation" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Moloro Chicken Farm - Home">
+                <span class="logo-icon" aria-hidden="true">&#127831;</span>
+                <span class="logo-text">Moloro<span class="logo-accent">Chicken Farm</span></span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger" aria-hidden="true"></span>
+            </button>
+            <ul class="nav-links" id="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem" class="nav-link">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem" class="nav-link">About</a></li>
+                <li role="none"><a href="services.html" role="menuitem" class="nav-link">Services</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem" class="nav-link active">Gallery</a></li>
+                <li role="none"><a href="contact.html" role="menuitem" class="nav-link nav-link--cta">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Banner -->
+        <section class="page-banner page-banner--gallery" aria-label="Gallery">
+            <div class="page-banner-overlay" aria-hidden="true"></div>
+            <div class="section-container page-banner-content">
+                <div class="section-label section-label--light">Life on the Farm</div>
+                <h1 class="page-banner-title">Our Farm<br>Gallery</h1>
+                <p class="page-banner-subtitle">Take a look at everyday life at Moloro Chicken Farm — our chickens, our land, and the products we're proud to offer.</p>
+            </div>
+        </section>
+
+        <!-- Gallery Grid -->
+        <section class="section" aria-labelledby="gallery-heading">
+            <div class="section-container">
+                <h2 id="gallery-heading" class="sr-only">Farm Photo Gallery</h2>
+
+                <!-- Filter tabs -->
+                <div class="gallery-filters" role="tablist" aria-label="Filter gallery">
+                    <button class="gallery-filter active" role="tab" aria-selected="true" data-filter="all">All Photos</button>
+                    <button class="gallery-filter" role="tab" aria-selected="false" data-filter="chickens">Chickens</button>
+                    <button class="gallery-filter" role="tab" aria-selected="false" data-filter="eggs">Eggs</button>
+                    <button class="gallery-filter" role="tab" aria-selected="false" data-filter="farm">Farm Life</button>
+                    <button class="gallery-filter" role="tab" aria-selected="false" data-filter="chicks">Chicks</button>
+                </div>
+
+                <div class="gallery-grid gallery-grid--full" role="list">
+                    <!-- Row 1 -->
+                    <div class="gallery-item gallery-item--wide" role="listitem" data-category="chickens">
+                        <div class="gallery-placeholder" role="img" aria-label="Free-range chickens roaming the Moloro farm">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Free-Range Chickens on Open Land</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="eggs">
+                        <div class="gallery-placeholder" role="img" aria-label="Fresh eggs collected from the farm">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Fresh Eggs — Collected Daily</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="gallery-item" role="listitem" data-category="chicks">
+                        <div class="gallery-placeholder" role="img" aria-label="Healthy day-old chicks">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Healthy Day-Old Chicks</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="farm">
+                        <div class="gallery-placeholder" role="img" aria-label="Elvis Machate feeding the chickens">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Elvis Machate — Feeding Time</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="chickens">
+                        <div class="gallery-placeholder" role="img" aria-label="Chickens in the yard">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Chickens in the Yard</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="gallery-item gallery-item--wide" role="listitem" data-category="farm">
+                        <div class="gallery-placeholder" role="img" aria-label="Panoramic view of Moloro Chicken Farm">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Our Beautiful Farm — Limpopo, South Africa</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="eggs">
+                        <div class="gallery-placeholder" role="img" aria-label="Egg trays ready for sale">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Egg Trays — Ready for Sale</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 4 -->
+                    <div class="gallery-item" role="listitem" data-category="farm">
+                        <div class="gallery-placeholder" role="img" aria-label="Chicken coops and housing">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Chicken Coops &amp; Housing</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="chicks">
+                        <div class="gallery-placeholder" role="img" aria-label="Chicks under heat lamp">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Chicks Under Heat Lamp</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="farm">
+                        <div class="gallery-placeholder" role="img" aria-label="Feed storage area">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Feed Storage Area</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 5 -->
+                    <div class="gallery-item gallery-item--wide" role="listitem" data-category="chickens">
+                        <div class="gallery-placeholder" role="img" aria-label="Sunset at Moloro Chicken Farm">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Sunset at Moloro Chicken Farm</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" role="listitem" data-category="farm">
+                        <div class="gallery-placeholder" role="img" aria-label="Water and feeding stations">
+                            <div class="gp-icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="10" width="36" height="28" rx="2"/><circle cx="18" cy="22" r="4"/><path d="M6 34l10-8 6 4 10-10 10 8"/></svg></div>
+                            <span>Water &amp; Feeding Stations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="gallery-note">These are placeholder images. Replace them with actual photos from Moloro Chicken Farm for the best experience.</p>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-banner" aria-label="Call to action">
+            <div class="cta-overlay" aria-hidden="true"></div>
+            <div class="section-container cta-content">
+                <h2 class="cta-title">Want to See the Farm in Person?</h2>
+                <p class="cta-text">Schedule a farm visit with Elvis Machate and see our operations up close.</p>
+                <a href="contact.html" class="btn btn-primary btn-lg">Book a Visit</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo logo--footer" aria-label="Moloro Chicken Farm - Home">
+                        <span class="logo-icon" aria-hidden="true">&#127831;</span>
+                        <span class="logo-text">Moloro<span class="logo-accent">Chicken Farm</span></span>
+                    </a>
+                    <p class="footer-tagline">Premium free-range poultry, raised with care by Elvis Machate in Limpopo, South Africa.</p>
+                </div>
+                <div class="footer-links-group">
+                    <div class="footer-col">
+                        <h3 class="footer-heading">Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3 class="footer-heading">Products</h3>
+                        <ul class="footer-links">
+                            <li><a href="services.html">Live Chickens</a></li>
+                            <li><a href="services.html">Fresh Eggs</a></li>
+                            <li><a href="services.html">Day-Old Chicks</a></li>
+                            <li><a href="services.html">Chicken Feed</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-social-col">
+                    <h3 class="footer-heading">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Follow us on Facebook" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                        <a href="#" class="social-link" aria-label="Follow us on WhatsApp" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                        <a href="#" class="social-link" aria-label="Follow us on Instagram" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Moloro Chicken Farm. All rights reserved.</p>
+                <p class="footer-owner">Owned &amp; operated by Elvis Machate</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top" id="back-to-top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
